@@ -1,0 +1,30 @@
+body {
+  background-color: #f8f9faad;
+}
+
+/* Barra */
+#barra {
+  background-color: #7b858ae9 !important; /* negro */
+}
+
+/* los enlaces dentro del navbar */
+#barra .nav-link,
+#barra .navbar-brand {
+  color: #ffffff !important; /* blanco */
+}
+
+/* efecto hover */
+#barra .nav-link:hover,
+#barra .navbar-brand:hover {
+  color: #ffc107 !important; /* amarillo */
+}
+
+/*ícono del menú */
+.navbar-toggler {
+  background-color: #ffffff;
+}
+
+/* texto del carrusel */
+.carousel-item {
+  font-size: 1.1rem;
+}
